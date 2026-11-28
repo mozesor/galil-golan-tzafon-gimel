@@ -40,15 +40,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6aced69090bb5e6cc683127d@galil-golan-tzafon-gimel
 DTSTAMP:20260101T000000Z
-SUMMARY:⚽ גליל גולן צפון נגד אהלי טמרה (בית)
+SUMMARY:⚽ גליל גולן צפון נגד אהלי טמרה 2:1 (בית
+ )
 DTSTART:20261128T164500Z
 DTEND:20261128T181500Z
 DESCRIPTION:מחזור 5
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:משחק בעוד שעתיים
-TRIGGER:-PT2H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6aced69090bb5e6cc683129f@galil-golan-tzafon-gimel
