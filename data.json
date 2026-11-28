@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 5
   },
-  "fetchedAt": "2026-11-26T13:48:29.458Z",
+  "fetchedAt": "2026-11-28T14:03:42.974Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -953,18 +953,18 @@
       "id": "6aced69090bb5e6cc683128d",
       "date": "2026-11-28T07:20:00.000Z",
       "round": 5,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeec3",
         "pid": 6376,
         "name": "מכבי עירוני טמרה",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "id": "68d612211b7b720e58adeebc",
         "pid": 6897,
         "name": "מ.ס. חיפה רובי שפירא",
-        "goals": null
+        "goals": 4
       }
     },
     {
@@ -5651,6 +5651,19 @@
     },
     {
       "rank": 3,
+      "id": "68d612211b7b720e58adeebc",
+      "name": "מ.ס. חיפה רובי שפירא",
+      "games": 5,
+      "wins": 3,
+      "draws": 1,
+      "losses": 1,
+      "gf": 17,
+      "ga": 10,
+      "gd": 7,
+      "points": 10
+    },
+    {
+      "rank": 4,
       "id": "68d612211b7b720e58adef9b",
       "name": "הפועל עפולה צו פיוס",
       "games": 3,
@@ -5663,7 +5676,7 @@
       "points": 9
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "68d612211b7b720e58adef77",
       "name": "הפועל עירוני כרמיאל",
       "games": 4,
@@ -5676,7 +5689,7 @@
       "points": 9
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "68d612211b7b720e58adef6b",
       "name": "ביתר נהריה צו פיוס",
       "games": 3,
@@ -5686,19 +5699,6 @@
       "gf": 8,
       "ga": 2,
       "gd": 6,
-      "points": 7
-    },
-    {
-      "rank": 6,
-      "id": "68d612211b7b720e58adeebc",
-      "name": "מ.ס. חיפה רובי שפירא",
-      "games": 4,
-      "wins": 2,
-      "draws": 1,
-      "losses": 1,
-      "gf": 13,
-      "ga": 9,
-      "gd": 4,
       "points": 7
     },
     {
@@ -5861,13 +5861,13 @@
       "rank": 19,
       "id": "68d612211b7b720e58adeec3",
       "name": "מכבי עירוני טמרה",
-      "games": 3,
+      "games": 4,
       "wins": 1,
       "draws": 0,
-      "losses": 2,
-      "gf": 4,
-      "ga": 9,
-      "gd": -5,
+      "losses": 3,
+      "gf": 5,
+      "ga": 13,
+      "gd": -8,
       "points": 3
     },
     {
