@@ -50,11 +50,15 @@ BEGIN:VEVENT
 UID:6aced69090bb5e6cc683129f@galil-golan-tzafon-gimel
 DTSTAMP:20260101T000000Z
 SUMMARY:⚽ גליל גולן צפון נגד מכבי אחי נצרת (ח
- וץ) | מועד משוער
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-DESCRIPTION:מחזור 6\nמועד משוער: השעה טרם פורסמה
-  והיום עוד יכול לזוז. היומן יתעדכן לבד
+ וץ)
+DTSTART:20261205T160000Z
+DTEND:20261205T173000Z
+DESCRIPTION:מחזור 6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:משחק בעוד שעתיים
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6aced69090bb5e6cc6831230@galil-golan-tzafon-gimel
