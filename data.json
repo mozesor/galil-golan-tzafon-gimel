@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 6
   },
-  "fetchedAt": "2026-12-03T18:44:42.213Z",
+  "fetchedAt": "2026-12-04T16:08:24.582Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1078,29 +1078,6 @@
         "pid": 6182,
         "name": "ביתר נהריה צו פיוס",
         "goals": 1
-      }
-    },
-    {
-      "id": "6aced69090bb5e6cc683129f",
-      "date": "2026-12-05T15:00:00.000Z",
-      "round": 6,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef5c",
-        "pid": 5673,
-        "name": "מכבי אחי נצרת",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeedb",
-        "pid": 8526,
-        "name": "מ.כ. גליל גולן צפון",
-        "goals": null
-      },
-      "ifa": {
-        "date": "2026-12-05",
-        "time": null,
-        "venue": null
       }
     },
     {
