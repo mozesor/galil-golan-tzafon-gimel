@@ -14,9 +14,9 @@
   "league": {
     "id": 1270,
     "name": "ליגת ילדים ג' חוף",
-    "currentRound": 6
+    "currentRound": 4
   },
-  "fetchedAt": "2026-12-04T16:08:24.582Z",
+  "fetchedAt": "2026-12-06T08:44:11.382Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1078,60 +1078,6 @@
         "pid": 6182,
         "name": "ביתר נהריה צו פיוס",
         "goals": 1
-      }
-    },
-    {
-      "id": "6acc333c9878872a9639fc17",
-      "date": "2026-12-06T12:30:00.000Z",
-      "round": 6,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef40",
-        "pid": 7240,
-        "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeef9",
-        "pid": 2895,
-        "name": "הפ' רמות מנשה מגידו",
-        "goals": null
-      }
-    },
-    {
-      "id": "6aced69090bb5e6cc6831298",
-      "date": "2026-12-06T14:30:00.000Z",
-      "round": 6,
-      "finished": false,
-      "home": {
-        "id": "68e09e961b7b720e58c004a0",
-        "pid": 6105,
-        "name": "הפועל מ.א. משגב צו פיוס",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef35",
-        "pid": 5172,
-        "name": "הפ' נוף הגליל",
-        "goals": null
-      }
-    },
-    {
-      "id": "6aced69090bb5e6cc6831296",
-      "date": "2026-12-06T16:45:00.000Z",
-      "round": 6,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef65",
-        "pid": 4858,
-        "name": "הפועל קש",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef0b",
-        "pid": 7466,
-        "name": "הפועל בית שאן מסילות צו פיוס",
-        "goals": null
       }
     },
     {
