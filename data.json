@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 5
   },
-  "fetchedAt": "2026-12-09T04:41:37.288Z",
+  "fetchedAt": "2026-12-09T18:48:46.746Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1285,7 +1285,7 @@
     },
     {
       "id": "6aced69090bb5e6cc683126c",
-      "date": "2026-12-13T22:00:00.000Z",
+      "date": "2026-12-13T16:00:00.000Z",
       "round": 4,
       "finished": false,
       "home": {
@@ -1451,24 +1451,6 @@
       }
     },
     {
-      "id": "6aced69090bb5e6cc68312b5",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adeec5",
-        "pid": 2157,
-        "name": "הפועל חיפה 2",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef65",
-        "pid": 4858,
-        "name": "הפועל קש",
-        "goals": null
-      }
-    },
-    {
       "id": "6aced69090bb5e6cc68312b6",
       "date": "2026-12-18T22:00:00.000Z",
       "round": 7,
@@ -1537,6 +1519,24 @@
         "id": "68d612211b7b720e58adefa4",
         "pid": 3392,
         "name": "הפועל עירוני עראבה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6aced69090bb5e6cc68312b5",
+      "date": "2026-12-19T10:30:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeec5",
+        "pid": 2157,
+        "name": "הפועל חיפה 2",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef65",
+        "pid": 4858,
+        "name": "הפועל קש",
         "goals": null
       }
     },
