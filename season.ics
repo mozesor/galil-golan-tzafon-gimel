@@ -50,17 +50,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6aced69090bb5e6cc6831230@galil-golan-tzafon-gimel
 DTSTAMP:20260101T000000Z
-SUMMARY:⚽ גליל גולן צפון נגד הפועל מ.א. משגב (
- בית)
+SUMMARY:⚽ גליל גולן צפון נגד הפועל מ.א. משגב 1:
+ 0 (בית)
 DTSTART:20261210T120000Z
 DTEND:20261210T133000Z
 LOCATION:צפת
 DESCRIPTION:מחזור 1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:משחק בעוד שעתיים
-TRIGGER:-PT2H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6aced69090bb5e6cc68312a9@galil-golan-tzafon-gimel
