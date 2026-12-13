@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 4
   },
-  "fetchedAt": "2026-12-12T23:14:31.989Z",
+  "fetchedAt": "2026-12-13T14:57:37.753Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1379,24 +1379,6 @@
       }
     },
     {
-      "id": "6aced69090bb5e6cc68312ac",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef9b",
-        "pid": 2997,
-        "name": "הפועל עפולה צו פיוס",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeeb4",
-        "pid": 3137,
-        "name": "אהלי טמרה",
-        "goals": null
-      }
-    },
-    {
       "id": "6aced69090bb5e6cc68312ae",
       "date": "2026-12-18T22:00:00.000Z",
       "round": 7,
@@ -1505,8 +1487,26 @@
       }
     },
     {
+      "id": "6aced69090bb5e6cc68312b5",
+      "date": "2026-12-19T10:30:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeec5",
+        "pid": 2157,
+        "name": "הפועל חיפה 2",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef65",
+        "pid": 4858,
+        "name": "הפועל קש",
+        "goals": null
+      }
+    },
+    {
       "id": "6aced69090bb5e6cc68312ba",
-      "date": "2026-12-18T22:00:00.000Z",
+      "date": "2026-12-19T15:00:00.000Z",
       "round": 7,
       "finished": false,
       "home": {
@@ -1523,20 +1523,20 @@
       }
     },
     {
-      "id": "6aced69090bb5e6cc68312b5",
-      "date": "2026-12-19T10:30:00.000Z",
+      "id": "6aced69090bb5e6cc68312ac",
+      "date": "2026-12-19T16:00:00.000Z",
       "round": 7,
       "finished": false,
       "home": {
-        "id": "68d612211b7b720e58adeec5",
-        "pid": 2157,
-        "name": "הפועל חיפה 2",
+        "id": "68d612211b7b720e58adef9b",
+        "pid": 2997,
+        "name": "הפועל עפולה צו פיוס",
         "goals": null
       },
       "away": {
-        "id": "68d612211b7b720e58adef65",
-        "pid": 4858,
-        "name": "הפועל קש",
+        "id": "68d612211b7b720e58adeeb4",
+        "pid": 3137,
+        "name": "אהלי טמרה",
         "goals": null
       }
     },
