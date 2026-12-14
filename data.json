@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 4
   },
-  "fetchedAt": "2026-12-13T22:58:09.931Z",
+  "fetchedAt": "2026-12-14T23:16:33.909Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1320,6 +1320,42 @@
       }
     },
     {
+      "id": "6aced69090bb5e6cc68312b0",
+      "date": "2026-12-18T11:00:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68e41d4a1db3a1ff6a0c0fa6",
+        "pid": 3682,
+        "name": "מ.כ. הפועל גלבוע צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeecf",
+        "pid": 1233,
+        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6aced69090bb5e6cc68312b9",
+      "date": "2026-12-18T11:25:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeec3",
+        "pid": 6376,
+        "name": "מכבי עירוני טמרה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9e",
+        "pid": 5660,
+        "name": "הפועל עכו 1 צו פיוס",
+        "goals": null
+      }
+    },
+    {
       "id": "6aced69090bb5e6cc68312a6",
       "date": "2026-12-18T22:00:00.000Z",
       "round": 7,
@@ -1397,24 +1433,6 @@
       }
     },
     {
-      "id": "6aced69090bb5e6cc68312b0",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68e41d4a1db3a1ff6a0c0fa6",
-        "pid": 3682,
-        "name": "מ.כ. הפועל גלבוע צו פיוס",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeecf",
-        "pid": 1233,
-        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
-        "goals": null
-      }
-    },
-    {
       "id": "6aced69090bb5e6cc68312b1",
       "date": "2026-12-18T22:00:00.000Z",
       "round": 7,
@@ -1429,60 +1447,6 @@
         "id": "68d612211b7b720e58adeeb0",
         "pid": 2894,
         "name": "הפועל מטה אשר",
-        "goals": null
-      }
-    },
-    {
-      "id": "6aced69090bb5e6cc68312b6",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adeef9",
-        "pid": 2895,
-        "name": "הפ' רמות מנשה מגידו",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef94",
-        "pid": 2021,
-        "name": "הפ' יוקנעם ארז צו פיוס",
-        "goals": null
-      }
-    },
-    {
-      "id": "6aced69090bb5e6cc68312b7",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef77",
-        "pid": 5907,
-        "name": "הפועל עירוני כרמיאל",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef40",
-        "pid": 7240,
-        "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
-        "goals": null
-      }
-    },
-    {
-      "id": "6aced69090bb5e6cc68312b9",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adeec3",
-        "pid": 6376,
-        "name": "מכבי עירוני טמרה",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef9e",
-        "pid": 5660,
-        "name": "הפועל עכו 1 צו פיוס",
         "goals": null
       }
     },
@@ -1537,6 +1501,24 @@
         "id": "68d612211b7b720e58adeeb4",
         "pid": 3137,
         "name": "אהלי טמרה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6aced69090bb5e6cc68312b7",
+      "date": "2026-12-20T15:00:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef77",
+        "pid": 5907,
+        "name": "הפועל עירוני כרמיאל",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef40",
+        "pid": 7240,
+        "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
         "goals": null
       }
     },
@@ -1813,6 +1795,24 @@
         "date": "2026-12-26",
         "time": null,
         "venue": null
+      }
+    },
+    {
+      "id": "6aced69090bb5e6cc68312b6",
+      "date": "2027-01-03T13:00:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeef9",
+        "pid": 2895,
+        "name": "הפ' רמות מנשה מגידו",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef94",
+        "pid": 2021,
+        "name": "הפ' יוקנעם ארז צו פיוס",
+        "goals": null
       }
     },
     {
