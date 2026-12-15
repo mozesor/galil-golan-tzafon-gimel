@@ -14,9 +14,9 @@
   "league": {
     "id": 1270,
     "name": "ליגת ילדים ג' חוף",
-    "currentRound": 4
+    "currentRound": 5
   },
-  "fetchedAt": "2026-12-14T23:16:33.909Z",
+  "fetchedAt": "2026-12-15T16:59:54.249Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1338,6 +1338,24 @@
       }
     },
     {
+      "id": "6aced69090bb5e6cc68312a6",
+      "date": "2026-12-18T11:25:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef6b",
+        "pid": 6182,
+        "name": "ביתר נהריה צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef29",
+        "pid": 1909,
+        "name": "מכבי ס. מעלות תרשיחא צו פיוס",
+        "goals": null
+      }
+    },
+    {
       "id": "6aced69090bb5e6cc68312b9",
       "date": "2026-12-18T11:25:00.000Z",
       "round": 7,
@@ -1356,20 +1374,20 @@
       }
     },
     {
-      "id": "6aced69090bb5e6cc68312a6",
-      "date": "2026-12-18T22:00:00.000Z",
+      "id": "6aced69090bb5e6cc68312ab",
+      "date": "2026-12-18T13:00:00.000Z",
       "round": 7,
       "finished": false,
       "home": {
-        "id": "68d612211b7b720e58adef6b",
-        "pid": 6182,
-        "name": "ביתר נהריה צו פיוס",
+        "id": "68d612211b7b720e58adefbf",
+        "pid": 4181,
+        "name": "איחוד הפועל ביר אל מכסור",
         "goals": null
       },
       "away": {
-        "id": "68d612211b7b720e58adef29",
-        "pid": 1909,
-        "name": "מכבי ס. מעלות תרשיחא צו פיוס",
+        "id": "68d612211b7b720e58adef5c",
+        "pid": 5673,
+        "name": "מכבי אחי נצרת",
         "goals": null
       }
     },
@@ -1397,26 +1415,8 @@
       }
     },
     {
-      "id": "6aced69090bb5e6cc68312ab",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adefbf",
-        "pid": 4181,
-        "name": "איחוד הפועל ביר אל מכסור",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef5c",
-        "pid": 5673,
-        "name": "מכבי אחי נצרת",
-        "goals": null
-      }
-    },
-    {
       "id": "6aced69090bb5e6cc68312ae",
-      "date": "2026-12-18T22:00:00.000Z",
+      "date": "2026-12-19T08:00:00.000Z",
       "round": 7,
       "finished": false,
       "home": {
@@ -1429,24 +1429,6 @@
         "id": "68d612211b7b720e58adeefb",
         "pid": 3616,
         "name": "מ.כ. כרמל חיפה",
-        "goals": null
-      }
-    },
-    {
-      "id": "6aced69090bb5e6cc68312b1",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef35",
-        "pid": 5172,
-        "name": "הפ' נוף הגליל",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeeb0",
-        "pid": 2894,
-        "name": "הפועל מטה אשר",
         "goals": null
       }
     },
@@ -1465,6 +1447,24 @@
         "id": "68d612211b7b720e58adef65",
         "pid": 4858,
         "name": "הפועל קש",
+        "goals": null
+      }
+    },
+    {
+      "id": "6aced69090bb5e6cc68312b1",
+      "date": "2026-12-19T13:15:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef35",
+        "pid": 5172,
+        "name": "הפ' נוף הגליל",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeeb0",
+        "pid": 2894,
+        "name": "הפועל מטה אשר",
         "goals": null
       }
     },
@@ -5397,6 +5397,1644 @@
         "id": "68d612211b7b720e58adeefb",
         "pid": 3616,
         "name": "מ.כ. כרמל חיפה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e7d",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef29",
+        "pid": 1909,
+        "name": "מכבי ס. מעלות תרשיחא צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeeb4",
+        "pid": 3137,
+        "name": "אהלי טמרה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e7e",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeefb",
+        "pid": 3616,
+        "name": "מ.כ. כרמל חיפה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef5c",
+        "pid": 5673,
+        "name": "מכבי אחי נצרת",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e7f",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeecf",
+        "pid": 1233,
+        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef4f",
+        "pid": 8009,
+        "name": "מ.כדורגל נהלל יזראעל צפון",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e80",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeeb0",
+        "pid": 2894,
+        "name": "הפועל מטה אשר",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef6b",
+        "pid": 6182,
+        "name": "ביתר נהריה צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e81",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68e09e961b7b720e58c004a0",
+        "pid": 6105,
+        "name": "הפועל מ.א. משגב צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeedb",
+        "pid": 8526,
+        "name": "מ.כ. גליל גולן צפון",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e83",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef65",
+        "pid": 4858,
+        "name": "הפועל קש",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adefbf",
+        "pid": 4181,
+        "name": "איחוד הפועל ביר אל מכסור",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e84",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef94",
+        "pid": 2021,
+        "name": "הפ' יוקנעם ארז צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9b",
+        "pid": 2997,
+        "name": "הפועל עפולה צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e85",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef40",
+        "pid": 7240,
+        "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68e09ea61b7b720e58c00d44",
+        "pid": 1677,
+        "name": "עירוני נשר אברהם אלטר",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e86",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef9e",
+        "pid": 5660,
+        "name": "הפועל עכו 1 צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68e41d4a1db3a1ff6a0c0fa6",
+        "pid": 3682,
+        "name": "מ.כ. הפועל גלבוע צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e87",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adefa4",
+        "pid": 3392,
+        "name": "הפועל עירוני עראבה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef35",
+        "pid": 5172,
+        "name": "הפ' נוף הגליל",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e88",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeebc",
+        "pid": 6897,
+        "name": "מ.ס. חיפה רובי שפירא",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef0b",
+        "pid": 7466,
+        "name": "הפועל בית שאן מסילות צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e89",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeec3",
+        "pid": 6376,
+        "name": "מכבי עירוני טמרה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeec5",
+        "pid": 2157,
+        "name": "הפועל חיפה 2",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306489156e447b1e1e8a",
+      "date": "2027-04-23T21:00:00.000Z",
+      "round": 24,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef77",
+        "pid": 5907,
+        "name": "הפועל עירוני כרמיאל",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeef9",
+        "pid": 2895,
+        "name": "הפ' רמות מנשה מגידו",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e8c",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef77",
+        "pid": 5907,
+        "name": "הפועל עירוני כרמיאל",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef29",
+        "pid": 1909,
+        "name": "מכבי ס. מעלות תרשיחא צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e8d",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeef9",
+        "pid": 2895,
+        "name": "הפ' רמות מנשה מגידו",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeec3",
+        "pid": 6376,
+        "name": "מכבי עירוני טמרה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e8e",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeec5",
+        "pid": 2157,
+        "name": "הפועל חיפה 2",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeebc",
+        "pid": 6897,
+        "name": "מ.ס. חיפה רובי שפירא",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e8f",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef0b",
+        "pid": 7466,
+        "name": "הפועל בית שאן מסילות צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adefa4",
+        "pid": 3392,
+        "name": "הפועל עירוני עראבה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e90",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef35",
+        "pid": 5172,
+        "name": "הפ' נוף הגליל",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9e",
+        "pid": 5660,
+        "name": "הפועל עכו 1 צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e91",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68e41d4a1db3a1ff6a0c0fa6",
+        "pid": 3682,
+        "name": "מ.כ. הפועל גלבוע צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef40",
+        "pid": 7240,
+        "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e92",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef9b",
+        "pid": 2997,
+        "name": "הפועל עפולה צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef65",
+        "pid": 4858,
+        "name": "הפועל קש",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e93",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adefbf",
+        "pid": 4181,
+        "name": "איחוד הפועל ביר אל מכסור",
+        "goals": null
+      },
+      "away": {
+        "id": "68e09e961b7b720e58c004a0",
+        "pid": 6105,
+        "name": "הפועל מ.א. משגב צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e94",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeedb",
+        "pid": 8526,
+        "name": "מ.כ. גליל גולן צפון",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeeb0",
+        "pid": 2894,
+        "name": "הפועל מטה אשר",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e95",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef6b",
+        "pid": 6182,
+        "name": "ביתר נהריה צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeecf",
+        "pid": 1233,
+        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e96",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef4f",
+        "pid": 8009,
+        "name": "מ.כדורגל נהלל יזראעל צפון",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeefb",
+        "pid": 3616,
+        "name": "מ.כ. כרמל חיפה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e97",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef94",
+        "pid": 2021,
+        "name": "הפ' יוקנעם ארז צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68e09ea61b7b720e58c00d44",
+        "pid": 1677,
+        "name": "עירוני נשר אברהם אלטר",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e98",
+      "date": "2027-04-30T21:00:00.000Z",
+      "round": 25,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef5c",
+        "pid": 5673,
+        "name": "מכבי אחי נצרת",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeeb4",
+        "pid": 3137,
+        "name": "אהלי טמרה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e9a",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef29",
+        "pid": 1909,
+        "name": "מכבי ס. מעלות תרשיחא צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef5c",
+        "pid": 5673,
+        "name": "מכבי אחי נצרת",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e9b",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeeb4",
+        "pid": 3137,
+        "name": "אהלי טמרה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef4f",
+        "pid": 8009,
+        "name": "מ.כדורגל נהלל יזראעל צפון",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e9c",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeefb",
+        "pid": 3616,
+        "name": "מ.כ. כרמל חיפה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef6b",
+        "pid": 6182,
+        "name": "ביתר נהריה צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e9d",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeecf",
+        "pid": 1233,
+        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeedb",
+        "pid": 8526,
+        "name": "מ.כ. גליל גולן צפון",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1e9f",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeeb0",
+        "pid": 2894,
+        "name": "הפועל מטה אשר",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adefbf",
+        "pid": 4181,
+        "name": "איחוד הפועל ביר אל מכסור",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ea0",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68e09e961b7b720e58c004a0",
+        "pid": 6105,
+        "name": "הפועל מ.א. משגב צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9b",
+        "pid": 2997,
+        "name": "הפועל עפולה צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ea1",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef65",
+        "pid": 4858,
+        "name": "הפועל קש",
+        "goals": null
+      },
+      "away": {
+        "id": "68e09ea61b7b720e58c00d44",
+        "pid": 1677,
+        "name": "עירוני נשר אברהם אלטר",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ea2",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef94",
+        "pid": 2021,
+        "name": "הפ' יוקנעם ארז צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68e41d4a1db3a1ff6a0c0fa6",
+        "pid": 3682,
+        "name": "מ.כ. הפועל גלבוע צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ea3",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef40",
+        "pid": 7240,
+        "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef35",
+        "pid": 5172,
+        "name": "הפ' נוף הגליל",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ea4",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef9e",
+        "pid": 5660,
+        "name": "הפועל עכו 1 צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef0b",
+        "pid": 7466,
+        "name": "הפועל בית שאן מסילות צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ea5",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adefa4",
+        "pid": 3392,
+        "name": "הפועל עירוני עראבה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeec5",
+        "pid": 2157,
+        "name": "הפועל חיפה 2",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ea6",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeebc",
+        "pid": 6897,
+        "name": "מ.ס. חיפה רובי שפירא",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeef9",
+        "pid": 2895,
+        "name": "הפ' רמות מנשה מגידו",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ea7",
+      "date": "2027-05-07T21:00:00.000Z",
+      "round": 26,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeec3",
+        "pid": 6376,
+        "name": "מכבי עירוני טמרה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef77",
+        "pid": 5907,
+        "name": "הפועל עירוני כרמיאל",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ea9",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeec3",
+        "pid": 6376,
+        "name": "מכבי עירוני טמרה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef29",
+        "pid": 1909,
+        "name": "מכבי ס. מעלות תרשיחא צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eaa",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef77",
+        "pid": 5907,
+        "name": "הפועל עירוני כרמיאל",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeebc",
+        "pid": 6897,
+        "name": "מ.ס. חיפה רובי שפירא",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eab",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef0b",
+        "pid": 7466,
+        "name": "הפועל בית שאן מסילות צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef40",
+        "pid": 7240,
+        "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eac",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef35",
+        "pid": 5172,
+        "name": "הפ' נוף הגליל",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef94",
+        "pid": 2021,
+        "name": "הפ' יוקנעם ארז צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ead",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68e41d4a1db3a1ff6a0c0fa6",
+        "pid": 3682,
+        "name": "מ.כ. הפועל גלבוע צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef65",
+        "pid": 4858,
+        "name": "הפועל קש",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eae",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68e09ea61b7b720e58c00d44",
+        "pid": 1677,
+        "name": "עירוני נשר אברהם אלטר",
+        "goals": null
+      },
+      "away": {
+        "id": "68e09e961b7b720e58c004a0",
+        "pid": 6105,
+        "name": "הפועל מ.א. משגב צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eaf",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef9b",
+        "pid": 2997,
+        "name": "הפועל עפולה צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeeb0",
+        "pid": 2894,
+        "name": "הפועל מטה אשר",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eb0",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adefbf",
+        "pid": 4181,
+        "name": "איחוד הפועל ביר אל מכסור",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeecf",
+        "pid": 1233,
+        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eb1",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef6b",
+        "pid": 6182,
+        "name": "ביתר נהריה צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeeb4",
+        "pid": 3137,
+        "name": "אהלי טמרה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eb2",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef4f",
+        "pid": 8009,
+        "name": "מ.כדורגל נהלל יזראעל צפון",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef5c",
+        "pid": 5673,
+        "name": "מכבי אחי נצרת",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eb3",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adefa4",
+        "pid": 3392,
+        "name": "הפועל עירוני עראבה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeef9",
+        "pid": 2895,
+        "name": "הפ' רמות מנשה מגידו",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eb4",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef9e",
+        "pid": 5660,
+        "name": "הפועל עכו 1 צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeec5",
+        "pid": 2157,
+        "name": "הפועל חיפה 2",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eb5",
+      "date": "2027-05-14T21:00:00.000Z",
+      "round": 27,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeefb",
+        "pid": 3616,
+        "name": "מ.כ. כרמל חיפה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeedb",
+        "pid": 8526,
+        "name": "מ.כ. גליל גולן צפון",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eb7",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef29",
+        "pid": 1909,
+        "name": "מכבי ס. מעלות תרשיחא צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef4f",
+        "pid": 8009,
+        "name": "מ.כדורגל נהלל יזראעל צפון",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eb8",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef5c",
+        "pid": 5673,
+        "name": "מכבי אחי נצרת",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef6b",
+        "pid": 6182,
+        "name": "ביתר נהריה צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1eb9",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeeb4",
+        "pid": 3137,
+        "name": "אהלי טמרה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeedb",
+        "pid": 8526,
+        "name": "מ.כ. גליל גולן צפון",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ebb",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeefb",
+        "pid": 3616,
+        "name": "מ.כ. כרמל חיפה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adefbf",
+        "pid": 4181,
+        "name": "איחוד הפועל ביר אל מכסור",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ebc",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeecf",
+        "pid": 1233,
+        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9b",
+        "pid": 2997,
+        "name": "הפועל עפולה צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ebd",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeeb0",
+        "pid": 2894,
+        "name": "הפועל מטה אשר",
+        "goals": null
+      },
+      "away": {
+        "id": "68e09ea61b7b720e58c00d44",
+        "pid": 1677,
+        "name": "עירוני נשר אברהם אלטר",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ebe",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68e09e961b7b720e58c004a0",
+        "pid": 6105,
+        "name": "הפועל מ.א. משגב צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68e41d4a1db3a1ff6a0c0fa6",
+        "pid": 3682,
+        "name": "מ.כ. הפועל גלבוע צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ebf",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef65",
+        "pid": 4858,
+        "name": "הפועל קש",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef35",
+        "pid": 5172,
+        "name": "הפ' נוף הגליל",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ec0",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef94",
+        "pid": 2021,
+        "name": "הפ' יוקנעם ארז צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef0b",
+        "pid": 7466,
+        "name": "הפועל בית שאן מסילות צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ec1",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef40",
+        "pid": 7240,
+        "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeec5",
+        "pid": 2157,
+        "name": "הפועל חיפה 2",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ec2",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef9e",
+        "pid": 5660,
+        "name": "הפועל עכו 1 צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeef9",
+        "pid": 2895,
+        "name": "הפ' רמות מנשה מגידו",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ec3",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adefa4",
+        "pid": 3392,
+        "name": "הפועל עירוני עראבה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef77",
+        "pid": 5907,
+        "name": "הפועל עירוני כרמיאל",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306589156e447b1e1ec4",
+      "date": "2027-05-17T21:00:00.000Z",
+      "round": 28,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeebc",
+        "pid": 6897,
+        "name": "מ.ס. חיפה רובי שפירא",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeec3",
+        "pid": 6376,
+        "name": "מכבי עירוני טמרה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ec6",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeebc",
+        "pid": 6897,
+        "name": "מ.ס. חיפה רובי שפירא",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef29",
+        "pid": 1909,
+        "name": "מכבי ס. מעלות תרשיחא צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ec7",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeec3",
+        "pid": 6376,
+        "name": "מכבי עירוני טמרה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adefa4",
+        "pid": 3392,
+        "name": "הפועל עירוני עראבה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ec8",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef77",
+        "pid": 5907,
+        "name": "הפועל עירוני כרמיאל",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9e",
+        "pid": 5660,
+        "name": "הפועל עכו 1 צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ec9",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeef9",
+        "pid": 2895,
+        "name": "הפ' רמות מנשה מגידו",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef40",
+        "pid": 7240,
+        "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1eca",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef0b",
+        "pid": 7466,
+        "name": "הפועל בית שאן מסילות צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef65",
+        "pid": 4858,
+        "name": "הפועל קש",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ecb",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef35",
+        "pid": 5172,
+        "name": "הפ' נוף הגליל",
+        "goals": null
+      },
+      "away": {
+        "id": "68e09e961b7b720e58c004a0",
+        "pid": 6105,
+        "name": "הפועל מ.א. משגב צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ecc",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68e41d4a1db3a1ff6a0c0fa6",
+        "pid": 3682,
+        "name": "מ.כ. הפועל גלבוע צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeeb0",
+        "pid": 2894,
+        "name": "הפועל מטה אשר",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ecd",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68e09ea61b7b720e58c00d44",
+        "pid": 1677,
+        "name": "עירוני נשר אברהם אלטר",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeecf",
+        "pid": 1233,
+        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ece",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef9b",
+        "pid": 2997,
+        "name": "הפועל עפולה צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeefb",
+        "pid": 3616,
+        "name": "מ.כ. כרמל חיפה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ecf",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adefbf",
+        "pid": 4181,
+        "name": "איחוד הפועל ביר אל מכסור",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeeb4",
+        "pid": 3137,
+        "name": "אהלי טמרה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ed0",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeedb",
+        "pid": 8526,
+        "name": "מ.כ. גליל גולן צפון",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef5c",
+        "pid": 5673,
+        "name": "מכבי אחי נצרת",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ed1",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef6b",
+        "pid": 6182,
+        "name": "ביתר נהריה צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef4f",
+        "pid": 8009,
+        "name": "מ.כדורגל נהלל יזראעל צפון",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ed2",
+      "date": "2027-05-21T21:00:00.000Z",
+      "round": 29,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef94",
+        "pid": 2021,
+        "name": "הפ' יוקנעם ארז צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeec5",
+        "pid": 2157,
+        "name": "הפועל חיפה 2",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ed4",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef29",
+        "pid": 1909,
+        "name": "מכבי ס. מעלות תרשיחא צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef6b",
+        "pid": 6182,
+        "name": "ביתר נהריה צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ed5",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef4f",
+        "pid": 8009,
+        "name": "מ.כדורגל נהלל יזראעל צפון",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeedb",
+        "pid": 8526,
+        "name": "מ.כ. גליל גולן צפון",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ed7",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef5c",
+        "pid": 5673,
+        "name": "מכבי אחי נצרת",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adefbf",
+        "pid": 4181,
+        "name": "איחוד הפועל ביר אל מכסור",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ed8",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeeb4",
+        "pid": 3137,
+        "name": "אהלי טמרה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef9b",
+        "pid": 2997,
+        "name": "הפועל עפולה צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ed9",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeefb",
+        "pid": 3616,
+        "name": "מ.כ. כרמל חיפה",
+        "goals": null
+      },
+      "away": {
+        "id": "68e09ea61b7b720e58c00d44",
+        "pid": 1677,
+        "name": "עירוני נשר אברהם אלטר",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1eda",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeecf",
+        "pid": 1233,
+        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68e41d4a1db3a1ff6a0c0fa6",
+        "pid": 3682,
+        "name": "מ.כ. הפועל גלבוע צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1edb",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeeb0",
+        "pid": 2894,
+        "name": "הפועל מטה אשר",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef35",
+        "pid": 5172,
+        "name": "הפ' נוף הגליל",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1edc",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68e09e961b7b720e58c004a0",
+        "pid": 6105,
+        "name": "הפועל מ.א. משגב צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef0b",
+        "pid": 7466,
+        "name": "הפועל בית שאן מסילות צו פיוס",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1edd",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef65",
+        "pid": 4858,
+        "name": "הפועל קש",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeec5",
+        "pid": 2157,
+        "name": "הפועל חיפה 2",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ede",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef94",
+        "pid": 2021,
+        "name": "הפ' יוקנעם ארז צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeef9",
+        "pid": 2895,
+        "name": "הפ' רמות מנשה מגידו",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1edf",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef40",
+        "pid": 7240,
+        "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef77",
+        "pid": 5907,
+        "name": "הפועל עירוני כרמיאל",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ee0",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef9e",
+        "pid": 5660,
+        "name": "הפועל עכו 1 צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeec3",
+        "pid": 6376,
+        "name": "מכבי עירוני טמרה",
+        "goals": null
+      }
+    },
+    {
+      "id": "6b21306689156e447b1e1ee1",
+      "date": "2027-05-28T21:00:00.000Z",
+      "round": 30,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adefa4",
+        "pid": 3392,
+        "name": "הפועל עירוני עראבה",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeebc",
+        "pid": 6897,
+        "name": "מ.ס. חיפה רובי שפירא",
         "goals": null
       }
     }

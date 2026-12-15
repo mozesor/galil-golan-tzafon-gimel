@@ -236,4 +236,76 @@ DTEND;VALUE=DATE:20270418
 DESCRIPTION:מחזור 23\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
+BEGIN:VEVENT
+UID:6b21306489156e447b1e1e81@galil-golan-tzafon-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן צפון נגד הפועל מ.א. משגב (
+ חוץ) | מועד משוער
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+DESCRIPTION:מחזור 24\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21306589156e447b1e1e94@galil-golan-tzafon-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן צפון נגד הפועל מטה אשר (ב
+ ית) | מועד משוער
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+LOCATION:צפת או קרית שמונה
+DESCRIPTION:מחזור 25\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21306589156e447b1e1e9d@galil-golan-tzafon-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן צפון נגד מכבי צור שלום ק. 
+ ביאליק (חוץ) | מועד משוער
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+DESCRIPTION:מחזור 26\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21306589156e447b1e1eb5@galil-golan-tzafon-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן צפון נגד כרמל חיפה (חוץ) | 
+ מועד משוער
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+DESCRIPTION:מחזור 27\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21306589156e447b1e1eb9@galil-golan-tzafon-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן צפון נגד אהלי טמרה (חוץ) | 
+ מועד משוער
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+DESCRIPTION:מחזור 28\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21306689156e447b1e1ed0@galil-golan-tzafon-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן צפון נגד מכבי אחי נצרת (ב
+ ית) | מועד משוער
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+LOCATION:צפת או קרית שמונה
+DESCRIPTION:מחזור 29\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
+BEGIN:VEVENT
+UID:6b21306689156e447b1e1ed5@galil-golan-tzafon-gimel
+DTSTAMP:20260101T000000Z
+SUMMARY:⚽ גליל גולן צפון נגד דורגל נהלל יזרא
+ על צפון (חוץ) | מועד משוער
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+DESCRIPTION:מחזור 30\nמועד משוער: השעה טרם פורסמ
+ ה והיום עוד יכול לזוז. היומן יתעדכן לבד
+END:VEVENT
 END:VCALENDAR
