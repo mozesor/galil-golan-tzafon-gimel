@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 5
   },
-  "fetchedAt": "2026-12-15T16:59:54.249Z",
+  "fetchedAt": "2026-12-16T07:58:07.140Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1392,29 +1392,6 @@
       }
     },
     {
-      "id": "6aced69090bb5e6cc68312a9",
-      "date": "2026-12-18T22:00:00.000Z",
-      "round": 7,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adeedb",
-        "pid": 8526,
-        "name": "מ.כ. גליל גולן צפון",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef4f",
-        "pid": 8009,
-        "name": "מ.כדורגל נהלל יזראעל צפון",
-        "goals": null
-      },
-      "ifa": {
-        "date": "2026-12-19",
-        "time": null,
-        "venue": null
-      }
-    },
-    {
       "id": "6aced69090bb5e6cc68312ae",
       "date": "2026-12-19T08:00:00.000Z",
       "round": 7,
@@ -1430,6 +1407,29 @@
         "pid": 3616,
         "name": "מ.כ. כרמל חיפה",
         "goals": null
+      }
+    },
+    {
+      "id": "6aced69090bb5e6cc68312a9",
+      "date": "2026-12-19T09:45:00.000Z",
+      "round": 7,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef4f",
+        "pid": 8009,
+        "name": "מ.כדורגל נהלל יזראעל צפון",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeedb",
+        "pid": 8526,
+        "name": "מ.כ. גליל גולן צפון",
+        "goals": null
+      },
+      "ifa": {
+        "date": "2026-12-19",
+        "time": null,
+        "venue": null
       }
     },
     {
@@ -6828,15 +6828,15 @@
       "round": 30,
       "finished": false,
       "home": {
-        "id": "68d612211b7b720e58adef4f",
-        "pid": 8009,
-        "name": "מ.כדורגל נהלל יזראעל צפון",
-        "goals": null
-      },
-      "away": {
         "id": "68d612211b7b720e58adeedb",
         "pid": 8526,
         "name": "מ.כ. גליל גולן צפון",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef4f",
+        "pid": 8009,
+        "name": "מ.כדורגל נהלל יזראעל צפון",
         "goals": null
       }
     },

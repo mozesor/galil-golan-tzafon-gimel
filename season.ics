@@ -61,12 +61,15 @@ BEGIN:VEVENT
 UID:6aced69090bb5e6cc68312a9@galil-golan-tzafon-gimel
 DTSTAMP:20260101T000000Z
 SUMMARY:⚽ גליל גולן צפון נגד דורגל נהלל יזרא
- על צפון (בית) | מועד משוער
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-LOCATION:צפת או קרית שמונה
-DESCRIPTION:מחזור 7\nמועד משוער: השעה טרם פורסמה
-  והיום עוד יכול לזוז. היומן יתעדכן לבד
+ על צפון (חוץ)
+DTSTART:20261219T094500Z
+DTEND:20261219T111500Z
+DESCRIPTION:מחזור 7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:משחק בעוד שעתיים
+TRIGGER:-PT2H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6aced69090bb5e6cc68312d1@galil-golan-tzafon-gimel
@@ -302,9 +305,10 @@ BEGIN:VEVENT
 UID:6b21306689156e447b1e1ed5@galil-golan-tzafon-gimel
 DTSTAMP:20260101T000000Z
 SUMMARY:⚽ גליל גולן צפון נגד דורגל נהלל יזרא
- על צפון (חוץ) | מועד משוער
+ על צפון (בית) | מועד משוער
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 30\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT

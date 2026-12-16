@@ -11,9 +11,10 @@ BEGIN:VEVENT
 UID:6b21306689156e447b1e1ed5@galil-golan-tzafon-gimel
 DTSTAMP:20260101T000000Z
 SUMMARY:⚽ גליל גולן צפון נגד דורגל נהלל יזרא
- על צפון (חוץ) | מועד משוער
+ על צפון (בית) | מועד משוער
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
+LOCATION:צפת או קרית שמונה
 DESCRIPTION:מחזור 30\nמועד משוער: השעה טרם פורסמ
  ה והיום עוד יכול לזוז. היומן יתעדכן לבד
 END:VEVENT
