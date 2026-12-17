@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 5
   },
-  "fetchedAt": "2026-12-16T07:58:07.140Z",
+  "fetchedAt": "2026-12-17T00:52:25.604Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1305,18 +1305,18 @@
       "id": "6aced69090bb5e6cc6831285",
       "date": "2026-12-16T17:00:00.000Z",
       "round": 5,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68e41d4a1db3a1ff6a0c0fa6",
         "pid": 3682,
         "name": "מ.כ. הפועל גלבוע צו פיוס",
-        "goals": null
+        "goals": 4
       },
       "away": {
         "id": "68e09e961b7b720e58c004a0",
         "pid": 6105,
         "name": "הפועל מ.א. משגב צו פיוס",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -7055,6 +7055,19 @@
     },
     {
       "rank": 2,
+      "id": "68e41d4a1db3a1ff6a0c0fa6",
+      "name": "מ.כ. הפועל גלבוע צו פיוס",
+      "games": 5,
+      "wins": 5,
+      "draws": 0,
+      "losses": 0,
+      "gf": 21,
+      "ga": 5,
+      "gd": 16,
+      "points": 15
+    },
+    {
+      "rank": 3,
       "id": "68d612211b7b720e58adef5c",
       "name": "מכבי אחי נצרת",
       "games": 5,
@@ -7065,19 +7078,6 @@
       "ga": 7,
       "gd": 10,
       "points": 15
-    },
-    {
-      "rank": 3,
-      "id": "68e41d4a1db3a1ff6a0c0fa6",
-      "name": "מ.כ. הפועל גלבוע צו פיוס",
-      "games": 4,
-      "wins": 4,
-      "draws": 0,
-      "losses": 0,
-      "gf": 17,
-      "ga": 4,
-      "gd": 13,
-      "points": 12
     },
     {
       "rank": 4,
@@ -7224,19 +7224,6 @@
     },
     {
       "rank": 15,
-      "id": "68e09e961b7b720e58c004a0",
-      "name": "הפועל מ.א. משגב צו פיוס",
-      "games": 4,
-      "wins": 2,
-      "draws": 0,
-      "losses": 2,
-      "gf": 11,
-      "ga": 11,
-      "gd": 0,
-      "points": 6
-    },
-    {
-      "rank": 16,
       "id": "68d612211b7b720e58adef9e",
       "name": "הפועל עכו 1 צו פיוס",
       "games": 5,
@@ -7246,6 +7233,19 @@
       "gf": 15,
       "ga": 16,
       "gd": -1,
+      "points": 6
+    },
+    {
+      "rank": 16,
+      "id": "68e09e961b7b720e58c004a0",
+      "name": "הפועל מ.א. משגב צו פיוס",
+      "games": 5,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "gf": 12,
+      "ga": 15,
+      "gd": -3,
       "points": 6
     },
     {
