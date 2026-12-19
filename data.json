@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-19T17:57:11.881Z",
+  "fetchedAt": "2026-12-19T18:44:58.220Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1490,36 +1490,36 @@
       "id": "6aced69090bb5e6cc68312ba",
       "date": "2026-12-19T15:00:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeebc",
         "pid": 6897,
         "name": "מ.ס. חיפה רובי שפירא",
-        "goals": null
+        "goals": 4
       },
       "away": {
         "id": "68d612211b7b720e58adefa4",
         "pid": 3392,
         "name": "הפועל עירוני עראבה",
-        "goals": null
+        "goals": 1
       }
     },
     {
       "id": "6aced69090bb5e6cc68312ac",
       "date": "2026-12-19T16:00:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef9b",
         "pid": 2997,
         "name": "הפועל עפולה צו פיוס",
-        "goals": null
+        "goals": 5
       },
       "away": {
         "id": "68d612211b7b720e58adeeb4",
         "pid": 3137,
         "name": "אהלי טמרה",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -7125,6 +7125,19 @@
     },
     {
       "rank": 6,
+      "id": "68d612211b7b720e58adeebc",
+      "name": "מ.ס. חיפה רובי שפירא",
+      "games": 6,
+      "wins": 4,
+      "draws": 1,
+      "losses": 1,
+      "gf": 21,
+      "ga": 11,
+      "gd": 10,
+      "points": 13
+    },
+    {
+      "rank": 7,
       "id": "68d612211b7b720e58adeef9",
       "name": "הפ' רמות מנשה מגידו",
       "games": 5,
@@ -7137,7 +7150,7 @@
       "points": 12
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "68d612211b7b720e58adef40",
       "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
       "games": 5,
@@ -7150,7 +7163,7 @@
       "points": 10
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "68d612211b7b720e58adeec5",
       "name": "הפועל חיפה 2",
       "games": 7,
@@ -7160,19 +7173,6 @@
       "gf": 28,
       "ga": 16,
       "gd": 12,
-      "points": 10
-    },
-    {
-      "rank": 9,
-      "id": "68d612211b7b720e58adeebc",
-      "name": "מ.ס. חיפה רובי שפירא",
-      "games": 5,
-      "wins": 3,
-      "draws": 1,
-      "losses": 1,
-      "gf": 17,
-      "ga": 10,
-      "gd": 7,
       "points": 10
     },
     {
@@ -7322,13 +7322,13 @@
       "rank": 21,
       "id": "68d612211b7b720e58adefa4",
       "name": "הפועל עירוני עראבה",
-      "games": 5,
+      "games": 6,
       "wins": 1,
       "draws": 1,
-      "losses": 3,
-      "gf": 6,
-      "ga": 14,
-      "gd": -8,
+      "losses": 4,
+      "gf": 7,
+      "ga": 18,
+      "gd": -11,
       "points": 4
     },
     {
