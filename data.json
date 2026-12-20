@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-20T13:35:41.543Z",
+  "fetchedAt": "2026-12-20T17:59:34.382Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1526,18 +1526,18 @@
       "id": "6aced69090bb5e6cc68312b7",
       "date": "2026-12-20T15:00:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef77",
         "pid": 5907,
         "name": "הפועל עירוני כרמיאל",
-        "goals": null
+        "goals": 2
       },
       "away": {
         "id": "68d612211b7b720e58adef40",
         "pid": 7240,
         "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
-        "goals": null
+        "goals": 3
       }
     },
     {
@@ -7125,6 +7125,19 @@
     },
     {
       "rank": 6,
+      "id": "68d612211b7b720e58adef40",
+      "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
+      "games": 6,
+      "wins": 4,
+      "draws": 1,
+      "losses": 1,
+      "gf": 25,
+      "ga": 11,
+      "gd": 14,
+      "points": 13
+    },
+    {
+      "rank": 7,
       "id": "68d612211b7b720e58adeebc",
       "name": "מ.ס. חיפה רובי שפירא",
       "games": 6,
@@ -7137,7 +7150,7 @@
       "points": 13
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "68d612211b7b720e58adeef9",
       "name": "הפ' רמות מנשה מגידו",
       "games": 5,
@@ -7148,19 +7161,6 @@
       "ga": 8,
       "gd": 10,
       "points": 12
-    },
-    {
-      "rank": 8,
-      "id": "68d612211b7b720e58adef40",
-      "name": "הפועל חוף הכרמל / ממ 2 צו פיוס",
-      "games": 5,
-      "wins": 3,
-      "draws": 1,
-      "losses": 1,
-      "gf": 22,
-      "ga": 9,
-      "gd": 13,
-      "points": 10
     },
     {
       "rank": 9,
@@ -7192,13 +7192,13 @@
       "rank": 11,
       "id": "68d612211b7b720e58adef77",
       "name": "הפועל עירוני כרמיאל",
-      "games": 5,
+      "games": 6,
       "wins": 3,
       "draws": 0,
-      "losses": 2,
-      "gf": 10,
-      "ga": 6,
-      "gd": 4,
+      "losses": 3,
+      "gf": 12,
+      "ga": 9,
+      "gd": 3,
       "points": 9
     },
     {
