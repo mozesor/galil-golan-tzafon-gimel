@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-20T17:59:34.382Z",
+  "fetchedAt": "2026-12-21T16:03:19.055Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1595,6 +1595,24 @@
       }
     },
     {
+      "id": "6aced69090bb5e6cc68312bf",
+      "date": "2026-12-25T12:10:00.000Z",
+      "round": 8,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef9e",
+        "pid": 5660,
+        "name": "הפועל עכו 1 צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeebc",
+        "pid": 6897,
+        "name": "מ.ס. חיפה רובי שפירא",
+        "goals": null
+      }
+    },
+    {
       "id": "6aced69090bb5e6cc68312bd",
       "date": "2026-12-25T22:00:00.000Z",
       "round": 8,
@@ -1609,24 +1627,6 @@
         "id": "68d612211b7b720e58adefa4",
         "pid": 3392,
         "name": "הפועל עירוני עראבה",
-        "goals": null
-      }
-    },
-    {
-      "id": "6aced69090bb5e6cc68312bf",
-      "date": "2026-12-25T22:00:00.000Z",
-      "round": 8,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef9e",
-        "pid": 5660,
-        "name": "הפועל עכו 1 צו פיוס",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeebc",
-        "pid": 6897,
-        "name": "מ.ס. חיפה רובי שפירא",
         "goals": null
       }
     },
@@ -1663,42 +1663,6 @@
         "id": "68d612211b7b720e58adef77",
         "pid": 5907,
         "name": "הפועל עירוני כרמיאל",
-        "goals": null
-      }
-    },
-    {
-      "id": "6aced69090bb5e6cc68312c4",
-      "date": "2026-12-25T22:00:00.000Z",
-      "round": 8,
-      "finished": false,
-      "home": {
-        "id": "68e09e961b7b720e58c004a0",
-        "pid": 6105,
-        "name": "הפועל מ.א. משגב צו פיוס",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeec5",
-        "pid": 2157,
-        "name": "הפועל חיפה 2",
-        "goals": null
-      }
-    },
-    {
-      "id": "6aced69090bb5e6cc68312c6",
-      "date": "2026-12-25T22:00:00.000Z",
-      "round": 8,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adeeb0",
-        "pid": 2894,
-        "name": "הפועל מטה אשר",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adef0b",
-        "pid": 7466,
-        "name": "הפועל בית שאן מסילות צו פיוס",
         "goals": null
       }
     },
@@ -1757,24 +1721,6 @@
       }
     },
     {
-      "id": "6aced69090bb5e6cc68312ce",
-      "date": "2026-12-25T22:00:00.000Z",
-      "round": 8,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef4f",
-        "pid": 8009,
-        "name": "מ.כדורגל נהלל יזראעל צפון",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adefbf",
-        "pid": 4181,
-        "name": "איחוד הפועל ביר אל מכסור",
-        "goals": null
-      }
-    },
-    {
       "id": "6aced69090bb5e6cc68312d1",
       "date": "2026-12-25T22:00:00.000Z",
       "round": 8,
@@ -1812,6 +1758,60 @@
         "id": "68d612211b7b720e58adeef9",
         "pid": 2895,
         "name": "הפ' רמות מנשה מגידו",
+        "goals": null
+      }
+    },
+    {
+      "id": "6aced69090bb5e6cc68312ce",
+      "date": "2026-12-26T15:00:00.000Z",
+      "round": 8,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adef4f",
+        "pid": 8009,
+        "name": "מ.כדורגל נהלל יזראעל צפון",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adefbf",
+        "pid": 4181,
+        "name": "איחוד הפועל ביר אל מכסור",
+        "goals": null
+      }
+    },
+    {
+      "id": "6aced69090bb5e6cc68312c4",
+      "date": "2026-12-27T16:30:00.000Z",
+      "round": 8,
+      "finished": false,
+      "home": {
+        "id": "68e09e961b7b720e58c004a0",
+        "pid": 6105,
+        "name": "הפועל מ.א. משגב צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adeec5",
+        "pid": 2157,
+        "name": "הפועל חיפה 2",
+        "goals": null
+      }
+    },
+    {
+      "id": "6aced69090bb5e6cc68312c6",
+      "date": "2026-12-29T16:35:00.000Z",
+      "round": 8,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeeb0",
+        "pid": 2894,
+        "name": "הפועל מטה אשר",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef0b",
+        "pid": 7466,
+        "name": "הפועל בית שאן מסילות צו פיוס",
         "goals": null
       }
     },
