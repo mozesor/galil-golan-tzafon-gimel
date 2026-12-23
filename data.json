@@ -14,9 +14,9 @@
   "league": {
     "id": 1270,
     "name": "ליגת ילדים ג' חוף",
-    "currentRound": 6
+    "currentRound": 7
   },
-  "fetchedAt": "2026-12-22T23:29:39.358Z",
+  "fetchedAt": "2026-12-23T03:35:09.222Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1636,26 +1636,8 @@
       }
     },
     {
-      "id": "6aced69090bb5e6cc68312bf",
-      "date": "2026-12-25T12:10:00.000Z",
-      "round": 8,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adef9e",
-        "pid": 5660,
-        "name": "הפועל עכו 1 צו פיוס",
-        "goals": null
-      },
-      "away": {
-        "id": "68d612211b7b720e58adeebc",
-        "pid": 6897,
-        "name": "מ.ס. חיפה רובי שפירא",
-        "goals": null
-      }
-    },
-    {
       "id": "6aced69090bb5e6cc68312bd",
-      "date": "2026-12-25T22:00:00.000Z",
+      "date": "2026-12-25T12:00:00.000Z",
       "round": 8,
       "finished": false,
       "home": {
@@ -1672,20 +1654,20 @@
       }
     },
     {
-      "id": "6aced69090bb5e6cc68312c8",
-      "date": "2026-12-25T22:00:00.000Z",
+      "id": "6aced69090bb5e6cc68312bf",
+      "date": "2026-12-25T12:10:00.000Z",
       "round": 8,
       "finished": false,
       "home": {
-        "id": "68d612211b7b720e58adeecf",
-        "pid": 1233,
-        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+        "id": "68d612211b7b720e58adef9e",
+        "pid": 5660,
+        "name": "הפועל עכו 1 צו פיוס",
         "goals": null
       },
       "away": {
-        "id": "68d612211b7b720e58adef35",
-        "pid": 5172,
-        "name": "הפ' נוף הגליל",
+        "id": "68d612211b7b720e58adeebc",
+        "pid": 6897,
+        "name": "מ.ס. חיפה רובי שפירא",
         "goals": null
       }
     },
@@ -1776,6 +1758,24 @@
         "id": "68d612211b7b720e58adeec5",
         "pid": 2157,
         "name": "הפועל חיפה 2",
+        "goals": null
+      }
+    },
+    {
+      "id": "6aced69090bb5e6cc68312c8",
+      "date": "2026-12-29T13:00:00.000Z",
+      "round": 8,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeecf",
+        "pid": 1233,
+        "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+        "goals": null
+      },
+      "away": {
+        "id": "68d612211b7b720e58adef35",
+        "pid": 5172,
+        "name": "הפ' נוף הגליל",
         "goals": null
       }
     },
