@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 7
   },
-  "fetchedAt": "2026-12-23T03:35:09.222Z",
+  "fetchedAt": "2026-12-23T22:48:37.884Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1328,7 +1328,7 @@
         "id": "68e41d4a1db3a1ff6a0c0fa6",
         "pid": 3682,
         "name": "מ.כ. הפועל גלבוע צו פיוס",
-        "goals": 4
+        "goals": 1
       },
       "away": {
         "id": "68e09e961b7b720e58c004a0",
@@ -1580,18 +1580,18 @@
       "id": "6aced69090bb5e6cc68312b4",
       "date": "2026-12-23T17:00:00.000Z",
       "round": 7,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef0b",
         "pid": 7466,
         "name": "הפועל בית שאן מסילות צו פיוס",
-        "goals": null
+        "goals": 4
       },
       "away": {
         "id": "68e09e961b7b720e58c004a0",
         "pid": 6105,
         "name": "הפועל מ.א. משגב צו פיוס",
-        "goals": null
+        "goals": 4
       }
     },
     {
@@ -7073,19 +7073,6 @@
     },
     {
       "rank": 2,
-      "id": "68e41d4a1db3a1ff6a0c0fa6",
-      "name": "מ.כ. הפועל גלבוע צו פיוס",
-      "games": 6,
-      "wins": 6,
-      "draws": 0,
-      "losses": 0,
-      "gf": 26,
-      "ga": 6,
-      "gd": 20,
-      "points": 18
-    },
-    {
-      "rank": 3,
       "id": "68d612211b7b720e58adef5c",
       "name": "מכבי אחי נצרת",
       "games": 7,
@@ -7096,6 +7083,19 @@
       "ga": 11,
       "gd": 9,
       "points": 18
+    },
+    {
+      "rank": 3,
+      "id": "68e41d4a1db3a1ff6a0c0fa6",
+      "name": "מ.כ. הפועל גלבוע צו פיוס",
+      "games": 6,
+      "wins": 5,
+      "draws": 1,
+      "losses": 0,
+      "gf": 23,
+      "ga": 6,
+      "gd": 17,
+      "points": 16
     },
     {
       "rank": 4,
@@ -7216,6 +7216,32 @@
     },
     {
       "rank": 13,
+      "id": "68e09e961b7b720e58c004a0",
+      "name": "הפועל מ.א. משגב צו פיוס",
+      "games": 6,
+      "wins": 2,
+      "draws": 2,
+      "losses": 2,
+      "gf": 16,
+      "ga": 16,
+      "gd": 0,
+      "points": 8
+    },
+    {
+      "rank": 14,
+      "id": "68d612211b7b720e58adef0b",
+      "name": "הפועל בית שאן מסילות צו פיוס",
+      "games": 7,
+      "wins": 2,
+      "draws": 2,
+      "losses": 3,
+      "gf": 23,
+      "ga": 36,
+      "gd": -13,
+      "points": 8
+    },
+    {
+      "rank": 15,
       "id": "68d612211b7b720e58adeecf",
       "name": "מכבי צור שלום ק. ביאליק צו פיוס",
       "games": 4,
@@ -7228,7 +7254,7 @@
       "points": 7
     },
     {
-      "rank": 14,
+      "rank": 16,
       "id": "68d612211b7b720e58adef65",
       "name": "הפועל קש",
       "games": 7,
@@ -7239,32 +7265,6 @@
       "ga": 20,
       "gd": -2,
       "points": 7
-    },
-    {
-      "rank": 15,
-      "id": "68d612211b7b720e58adef0b",
-      "name": "הפועל בית שאן מסילות צו פיוס",
-      "games": 6,
-      "wins": 2,
-      "draws": 1,
-      "losses": 3,
-      "gf": 19,
-      "ga": 32,
-      "gd": -13,
-      "points": 7
-    },
-    {
-      "rank": 16,
-      "id": "68e09e961b7b720e58c004a0",
-      "name": "הפועל מ.א. משגב צו פיוס",
-      "games": 5,
-      "wins": 2,
-      "draws": 0,
-      "losses": 3,
-      "gf": 12,
-      "ga": 15,
-      "gd": -3,
-      "points": 6
     },
     {
       "rank": 17,
