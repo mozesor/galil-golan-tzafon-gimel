@@ -301,8 +301,6 @@ svg{display:block}
 .seg{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);position:relative;margin:16px 0 12px;background:var(--surface)}
 .seg button{position:relative;z-index:1;height:44px;font-weight:600;font-size:15px;color:var(--muted);transition:color 160ms ease}
 .seg button[aria-selected="true"]{color:#FAFBFE}
-#gamesSeg{grid-template-columns:repeat(2,1fr)}
-#gamesSeg .thumb{width:50%}
 .seg .thumb{position:absolute;top:0;bottom:0;inset-inline-start:0;width:calc(100% / 3);background:var(--club);transition:transform 240ms var(--ease-out)}
 .seg[data-i="1"] .thumb{transform:translateX(-100%)}
 .seg[data-i="2"] .thumb{transform:translateX(-200%)}
@@ -498,6 +496,7 @@ html,body{overflow-x:clip}
       <div class="seg" id="gamesSeg" data-i="0"><div class="thumb"></div>
         <button aria-selected="true" data-i="0">המשחקים שלנו</button>
         <button aria-selected="false" data-i="1">כל הליגה</button>
+        <button aria-selected="false" data-i="2">גביע</button>
       </div>
       <div id="roundsBar" class="rounds" hidden></div>
       <div id="gamesBody" class="list"></div>
@@ -962,7 +961,7 @@ function ticket(g,i=0,focus=ME.id){
 }
 function renderGames(first){
   const body=$("#gamesBody"),bar=$("#roundsBar");
-  if(state.gamesMode===2){ bar.hidden=true; body.innerHTML=cupHtml(); return; }
+  if(state.gamesMode===2){ bar.hidden=true; body.innerHTML=cupHtml(); const sel=body.querySelector(".rounds [aria-selected=true]"); if(sel){ const p=sel.parentNode,a=sel.getBoundingClientRect(),b=p.getBoundingClientRect(); p.scrollLeft+=a.left+a.width/2-b.left-b.width/2; } return; }
   if(state.gamesMode===0){
     bar.hidden=true; const my=myGames();
     body.innerHTML=my.length?my.map((g,i)=>ticket(g,i)).join(""):`<div class="empty"><b>אין משחקים</b>הלוח טרם פורסם.</div>`;
