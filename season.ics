@@ -96,15 +96,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6aced69090bb5e6cc68312d1@galil-golan-tzafon-gimel
 DTSTAMP:20260101T000000Z
-SUMMARY:⚽ גליל גולן צפון נגד ביתר נהריה (חוץ)
+SUMMARY:⚽ גליל גולן צפון נגד ביתר נהריה 0:5 (חו
+ ץ)
 DTSTART:20261225T110000Z
 DTEND:20261225T123000Z
 DESCRIPTION:מחזור 8
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:משחק בעוד שעתיים
-TRIGGER:-PT2H
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6aced69190bb5e6cc68312d5@galil-golan-tzafon-gimel
