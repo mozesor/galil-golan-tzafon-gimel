@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-25T17:21:40.707Z",
+  "fetchedAt": "2026-12-26T14:19:43.337Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1675,36 +1675,36 @@
       "id": "6aced69090bb5e6cc68312cb",
       "date": "2026-12-26T07:30:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeeb4",
         "pid": 3137,
         "name": "אהלי טמרה",
-        "goals": null
+        "goals": 5
       },
       "away": {
         "id": "68e09ea61b7b720e58c00d44",
         "pid": 1677,
         "name": "עירוני נשר אברהם אלטר",
-        "goals": null
+        "goals": 0
       }
     },
     {
       "id": "6aced69090bb5e6cc68312c2",
       "date": "2026-12-26T09:00:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef65",
         "pid": 4858,
         "name": "הפועל קש",
-        "goals": null
+        "goals": 4
       },
       "away": {
         "id": "68d612211b7b720e58adeef9",
         "pid": 2895,
         "name": "הפ' רמות מנשה מגידו",
-        "goals": null
+        "goals": 2
       }
     },
     {
@@ -7153,13 +7153,13 @@
       "rank": 8,
       "id": "68d612211b7b720e58adeef9",
       "name": "הפ' רמות מנשה מגידו",
-      "games": 5,
+      "games": 6,
       "wins": 4,
       "draws": 0,
-      "losses": 1,
-      "gf": 18,
-      "ga": 8,
-      "gd": 10,
+      "losses": 2,
+      "gf": 20,
+      "ga": 12,
+      "gd": 8,
       "points": 12
     },
     {
@@ -7190,6 +7190,19 @@
     },
     {
       "rank": 11,
+      "id": "68d612211b7b720e58adef65",
+      "name": "הפועל קש",
+      "games": 8,
+      "wins": 3,
+      "draws": 1,
+      "losses": 4,
+      "gf": 22,
+      "ga": 22,
+      "gd": 0,
+      "points": 10
+    },
+    {
+      "rank": 12,
       "id": "68d612211b7b720e58adefbf",
       "name": "איחוד הפועל ביר אל מכסור",
       "games": 4,
@@ -7202,7 +7215,7 @@
       "points": 9
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "68d612211b7b720e58adef9e",
       "name": "הפועל עכו 1 צו פיוס",
       "games": 7,
@@ -7215,7 +7228,7 @@
       "points": 9
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "68d612211b7b720e58adeec3",
       "name": "מכבי עירוני טמרה",
       "games": 6,
@@ -7228,7 +7241,7 @@
       "points": 9
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "68e09e961b7b720e58c004a0",
       "name": "הפועל מ.א. משגב צו פיוס",
       "games": 6,
@@ -7241,7 +7254,7 @@
       "points": 8
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "68d612211b7b720e58adef0b",
       "name": "הפועל בית שאן מסילות צו פיוס",
       "games": 7,
@@ -7254,7 +7267,7 @@
       "points": 8
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "68d612211b7b720e58adeecf",
       "name": "מכבי צור שלום ק. ביאליק צו פיוס",
       "games": 4,
@@ -7264,19 +7277,6 @@
       "gf": 10,
       "ga": 9,
       "gd": 1,
-      "points": 7
-    },
-    {
-      "rank": 17,
-      "id": "68d612211b7b720e58adef65",
-      "name": "הפועל קש",
-      "games": 7,
-      "wins": 2,
-      "draws": 1,
-      "losses": 4,
-      "gf": 18,
-      "ga": 20,
-      "gd": -2,
       "points": 7
     },
     {
@@ -7307,19 +7307,32 @@
     },
     {
       "rank": 20,
-      "id": "68e09ea61b7b720e58c00d44",
-      "name": "עירוני נשר אברהם אלטר",
-      "games": 6,
+      "id": "68d612211b7b720e58adeeb4",
+      "name": "אהלי טמרה",
+      "games": 7,
       "wins": 1,
       "draws": 2,
-      "losses": 3,
-      "gf": 15,
-      "ga": 26,
-      "gd": -11,
+      "losses": 4,
+      "gf": 13,
+      "ga": 15,
+      "gd": -2,
       "points": 5
     },
     {
       "rank": 21,
+      "id": "68e09ea61b7b720e58c00d44",
+      "name": "עירוני נשר אברהם אלטר",
+      "games": 7,
+      "wins": 1,
+      "draws": 2,
+      "losses": 4,
+      "gf": 15,
+      "ga": 31,
+      "gd": -16,
+      "points": 5
+    },
+    {
+      "rank": 22,
       "id": "68d612211b7b720e58adeefb",
       "name": "מ.כ. כרמל חיפה",
       "games": 6,
@@ -7332,7 +7345,7 @@
       "points": 4
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "68d612211b7b720e58adef4f",
       "name": "מ.כדורגל נהלל יזראעל צפון",
       "games": 6,
@@ -7345,7 +7358,7 @@
       "points": 4
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "68d612211b7b720e58adeeb0",
       "name": "הפועל מטה אשר",
       "games": 6,
@@ -7358,7 +7371,7 @@
       "points": 3
     },
     {
-      "rank": 24,
+      "rank": 25,
       "id": "68d612211b7b720e58adef94",
       "name": "הפ' יוקנעם ארז צו פיוס",
       "games": 7,
@@ -7369,19 +7382,6 @@
       "ga": 56,
       "gd": -46,
       "points": 3
-    },
-    {
-      "rank": 25,
-      "id": "68d612211b7b720e58adeeb4",
-      "name": "אהלי טמרה",
-      "games": 6,
-      "wins": 0,
-      "draws": 2,
-      "losses": 4,
-      "gf": 8,
-      "ga": 15,
-      "gd": -7,
-      "points": 2
     },
     {
       "rank": 26,
