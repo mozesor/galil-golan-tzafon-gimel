@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-26T18:58:59.572Z",
+  "fetchedAt": "2026-12-26T22:53:13.120Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1729,18 +1729,18 @@
       "id": "6aced69090bb5e6cc68312c9",
       "date": "2026-12-26T16:45:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeefb",
         "pid": 3616,
         "name": "מ.כ. כרמל חיפה",
-        "goals": null
+        "goals": 1
       },
       "away": {
         "id": "68e41d4a1db3a1ff6a0c0fa6",
         "pid": 3682,
         "name": "מ.כ. הפועל גלבוע צו פיוס",
-        "goals": null
+        "goals": 8
       }
     },
     {
@@ -7060,6 +7060,19 @@
   "standings": [
     {
       "rank": 1,
+      "id": "68e41d4a1db3a1ff6a0c0fa6",
+      "name": "מ.כ. הפועל גלבוע צו פיוס",
+      "games": 7,
+      "wins": 6,
+      "draws": 1,
+      "losses": 0,
+      "gf": 31,
+      "ga": 7,
+      "gd": 24,
+      "points": 19
+    },
+    {
+      "rank": 2,
       "id": "68d612211b7b720e58adef9b",
       "name": "הפועל עפולה צו פיוס",
       "games": 7,
@@ -7072,7 +7085,7 @@
       "points": 18
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "68d612211b7b720e58adef5c",
       "name": "מכבי אחי נצרת",
       "games": 7,
@@ -7085,7 +7098,7 @@
       "points": 18
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "68d612211b7b720e58adef6b",
       "name": "ביתר נהריה צו פיוס",
       "games": 8,
@@ -7096,19 +7109,6 @@
       "ga": 9,
       "gd": 19,
       "points": 17
-    },
-    {
-      "rank": 4,
-      "id": "68e41d4a1db3a1ff6a0c0fa6",
-      "name": "מ.כ. הפועל גלבוע צו פיוס",
-      "games": 6,
-      "wins": 5,
-      "draws": 1,
-      "losses": 0,
-      "gf": 23,
-      "ga": 6,
-      "gd": 17,
-      "points": 16
     },
     {
       "rank": 5,
@@ -7348,13 +7348,13 @@
       "rank": 23,
       "id": "68d612211b7b720e58adeefb",
       "name": "מ.כ. כרמל חיפה",
-      "games": 6,
+      "games": 7,
       "wins": 1,
       "draws": 1,
-      "losses": 4,
-      "gf": 16,
-      "ga": 24,
-      "gd": -8,
+      "losses": 5,
+      "gf": 17,
+      "ga": 32,
+      "gd": -15,
       "points": 4
     },
     {
