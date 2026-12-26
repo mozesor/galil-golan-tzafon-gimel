@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-26T14:19:43.337Z",
+  "fetchedAt": "2026-12-26T18:58:59.572Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1711,18 +1711,18 @@
       "id": "6aced69090bb5e6cc68312ce",
       "date": "2026-12-26T15:00:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adef4f",
         "pid": 8009,
         "name": "מ.כדורגל נהלל יזראעל צפון",
-        "goals": null
+        "goals": 4
       },
       "away": {
         "id": "68d612211b7b720e58adefbf",
         "pid": 4181,
         "name": "איחוד הפועל ביר אל מכסור",
-        "goals": null
+        "goals": 2
       }
     },
     {
@@ -7205,13 +7205,13 @@
       "rank": 12,
       "id": "68d612211b7b720e58adefbf",
       "name": "איחוד הפועל ביר אל מכסור",
-      "games": 4,
+      "games": 5,
       "wins": 3,
       "draws": 0,
-      "losses": 1,
-      "gf": 19,
-      "ga": 11,
-      "gd": 8,
+      "losses": 2,
+      "gf": 21,
+      "ga": 15,
+      "gd": 6,
       "points": 9
     },
     {
@@ -7294,6 +7294,19 @@
     },
     {
       "rank": 19,
+      "id": "68d612211b7b720e58adef4f",
+      "name": "מ.כדורגל נהלל יזראעל צפון",
+      "games": 7,
+      "wins": 2,
+      "draws": 1,
+      "losses": 4,
+      "gf": 15,
+      "ga": 27,
+      "gd": -12,
+      "points": 7
+    },
+    {
+      "rank": 20,
       "id": "68d612211b7b720e58adef35",
       "name": "הפ' נוף הגליל",
       "games": 6,
@@ -7306,7 +7319,7 @@
       "points": 6
     },
     {
-      "rank": 20,
+      "rank": 21,
       "id": "68d612211b7b720e58adeeb4",
       "name": "אהלי טמרה",
       "games": 7,
@@ -7319,7 +7332,7 @@
       "points": 5
     },
     {
-      "rank": 21,
+      "rank": 22,
       "id": "68e09ea61b7b720e58c00d44",
       "name": "עירוני נשר אברהם אלטר",
       "games": 7,
@@ -7332,7 +7345,7 @@
       "points": 5
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "68d612211b7b720e58adeefb",
       "name": "מ.כ. כרמל חיפה",
       "games": 6,
@@ -7342,19 +7355,6 @@
       "gf": 16,
       "ga": 24,
       "gd": -8,
-      "points": 4
-    },
-    {
-      "rank": 23,
-      "id": "68d612211b7b720e58adef4f",
-      "name": "מ.כדורגל נהלל יזראעל צפון",
-      "games": 6,
-      "wins": 1,
-      "draws": 1,
-      "losses": 4,
-      "gf": 11,
-      "ga": 25,
-      "gd": -14,
       "points": 4
     },
     {
