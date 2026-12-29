@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2026-12-28T19:57:15.586Z",
+  "fetchedAt": "2026-12-29T18:43:00.566Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -1765,36 +1765,36 @@
       "id": "6aced69090bb5e6cc68312c8",
       "date": "2026-12-29T13:00:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeecf",
         "pid": 1233,
         "name": "מכבי צור שלום ק. ביאליק צו פיוס",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "id": "68d612211b7b720e58adef35",
         "pid": 5172,
         "name": "הפ' נוף הגליל",
-        "goals": null
+        "goals": 2
       }
     },
     {
       "id": "6aced69090bb5e6cc68312c6",
       "date": "2026-12-29T16:35:00.000Z",
       "round": 8,
-      "finished": false,
+      "finished": true,
       "home": {
         "id": "68d612211b7b720e58adeeb0",
         "pid": 2894,
         "name": "הפועל מטה אשר",
-        "goals": null
+        "goals": 3
       },
       "away": {
         "id": "68d612211b7b720e58adef0b",
         "pid": 7466,
         "name": "הפועל בית שאן מסילות צו פיוס",
-        "goals": null
+        "goals": 1
       }
     },
     {
@@ -1848,6 +1848,24 @@
         "id": "68d612211b7b720e58adeec5",
         "pid": 2157,
         "name": "הפועל חיפה 2",
+        "goals": null
+      }
+    },
+    {
+      "id": "6aced69190bb5e6cc68312e4",
+      "date": "2027-01-08T07:00:00.000Z",
+      "round": 9,
+      "finished": false,
+      "home": {
+        "id": "68d612211b7b720e58adeef9",
+        "pid": 2895,
+        "name": "הפ' רמות מנשה מגידו",
+        "goals": null
+      },
+      "away": {
+        "id": "68e09e961b7b720e58c004a0",
+        "pid": 6105,
+        "name": "הפועל מ.א. משגב צו פיוס",
         "goals": null
       }
     },
@@ -1997,24 +2015,6 @@
         "id": "68d612211b7b720e58adeeb0",
         "pid": 2894,
         "name": "הפועל מטה אשר",
-        "goals": null
-      }
-    },
-    {
-      "id": "6aced69190bb5e6cc68312e4",
-      "date": "2027-01-08T22:00:00.000Z",
-      "round": 9,
-      "finished": false,
-      "home": {
-        "id": "68d612211b7b720e58adeef9",
-        "pid": 2895,
-        "name": "הפ' רמות מנשה מגידו",
-        "goals": null
-      },
-      "away": {
-        "id": "68e09e961b7b720e58c004a0",
-        "pid": 6105,
-        "name": "הפועל מ.א. משגב צו פיוס",
         "goals": null
       }
     },
@@ -7190,6 +7190,19 @@
     },
     {
       "rank": 11,
+      "id": "68d612211b7b720e58adeecf",
+      "name": "מכבי צור שלום ק. ביאליק צו פיוס",
+      "games": 5,
+      "wins": 3,
+      "draws": 1,
+      "losses": 1,
+      "gf": 13,
+      "ga": 11,
+      "gd": 2,
+      "points": 10
+    },
+    {
+      "rank": 12,
       "id": "68d612211b7b720e58adef65",
       "name": "הפועל קש",
       "games": 8,
@@ -7202,7 +7215,7 @@
       "points": 10
     },
     {
-      "rank": 12,
+      "rank": 13,
       "id": "68d612211b7b720e58adefbf",
       "name": "איחוד הפועל ביר אל מכסור",
       "games": 5,
@@ -7215,7 +7228,7 @@
       "points": 9
     },
     {
-      "rank": 13,
+      "rank": 14,
       "id": "68d612211b7b720e58adef9e",
       "name": "הפועל עכו 1 צו פיוס",
       "games": 7,
@@ -7228,7 +7241,7 @@
       "points": 9
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": "68d612211b7b720e58adeec3",
       "name": "מכבי עירוני טמרה",
       "games": 6,
@@ -7241,7 +7254,7 @@
       "points": 9
     },
     {
-      "rank": 15,
+      "rank": 16,
       "id": "68e09e961b7b720e58c004a0",
       "name": "הפועל מ.א. משגב צו פיוס",
       "games": 7,
@@ -7254,30 +7267,17 @@
       "points": 8
     },
     {
-      "rank": 16,
+      "rank": 17,
       "id": "68d612211b7b720e58adef0b",
       "name": "הפועל בית שאן מסילות צו פיוס",
-      "games": 7,
+      "games": 8,
       "wins": 2,
       "draws": 2,
-      "losses": 3,
-      "gf": 23,
-      "ga": 36,
-      "gd": -13,
+      "losses": 4,
+      "gf": 24,
+      "ga": 39,
+      "gd": -15,
       "points": 8
-    },
-    {
-      "rank": 17,
-      "id": "68d612211b7b720e58adeecf",
-      "name": "מכבי צור שלום ק. ביאליק צו פיוס",
-      "games": 4,
-      "wins": 2,
-      "draws": 1,
-      "losses": 1,
-      "gf": 10,
-      "ga": 9,
-      "gd": 1,
-      "points": 7
     },
     {
       "rank": 18,
@@ -7309,17 +7309,30 @@
       "rank": 20,
       "id": "68d612211b7b720e58adef35",
       "name": "הפ' נוף הגליל",
-      "games": 6,
+      "games": 7,
       "wins": 2,
       "draws": 0,
-      "losses": 4,
-      "gf": 11,
-      "ga": 16,
-      "gd": -5,
+      "losses": 5,
+      "gf": 13,
+      "ga": 19,
+      "gd": -6,
       "points": 6
     },
     {
       "rank": 21,
+      "id": "68d612211b7b720e58adeeb0",
+      "name": "הפועל מטה אשר",
+      "games": 7,
+      "wins": 2,
+      "draws": 0,
+      "losses": 5,
+      "gf": 15,
+      "ga": 27,
+      "gd": -12,
+      "points": 6
+    },
+    {
+      "rank": 22,
       "id": "68d612211b7b720e58adeeb4",
       "name": "אהלי טמרה",
       "games": 7,
@@ -7332,7 +7345,7 @@
       "points": 5
     },
     {
-      "rank": 22,
+      "rank": 23,
       "id": "68e09ea61b7b720e58c00d44",
       "name": "עירוני נשר אברהם אלטר",
       "games": 7,
@@ -7345,7 +7358,7 @@
       "points": 5
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "68d612211b7b720e58adeefb",
       "name": "מ.כ. כרמל חיפה",
       "games": 7,
@@ -7356,19 +7369,6 @@
       "ga": 32,
       "gd": -15,
       "points": 4
-    },
-    {
-      "rank": 24,
-      "id": "68d612211b7b720e58adeeb0",
-      "name": "הפועל מטה אשר",
-      "games": 6,
-      "wins": 1,
-      "draws": 0,
-      "losses": 5,
-      "gf": 12,
-      "ga": 26,
-      "gd": -14,
-      "points": 3
     },
     {
       "rank": 25,
@@ -11088,38 +11088,6 @@
         }
       },
       {
-        "id": "6b2dd2dd89156e447b20ae5f",
-        "date": "2027-01-01T22:00:00.000Z",
-        "round": 5,
-        "roundName": "שמינית גמר",
-        "home": {
-          "pid": 1055,
-          "name": "מכבי חיפה עודד",
-          "goals": null
-        },
-        "away": {
-          "pid": 2460,
-          "name": "הפ' כפס שמעון",
-          "goals": null
-        }
-      },
-      {
-        "id": "6b2dd2dd89156e447b20ae61",
-        "date": "2027-01-01T22:00:00.000Z",
-        "round": 5,
-        "roundName": "שמינית גמר",
-        "home": {
-          "pid": 2912,
-          "name": "הפ' תא יאיר לרמן",
-          "goals": null
-        },
-        "away": {
-          "pid": 6016,
-          "name": "מכבי עמישב פת צו פיוס",
-          "goals": null
-        }
-      },
-      {
         "id": "6b2dd2dd89156e447b20ae62",
         "date": "2027-01-01T22:00:00.000Z",
         "round": 5,
@@ -11136,22 +11104,6 @@
         }
       },
       {
-        "id": "6b2dd2dd89156e447b20ae63",
-        "date": "2027-01-01T22:00:00.000Z",
-        "round": 5,
-        "roundName": "שמינית גמר",
-        "home": {
-          "pid": 5321,
-          "name": "מכבי פת חיים הנדלר",
-          "goals": null
-        },
-        "away": {
-          "pid": 2310,
-          "name": "הפ' ניר רמת השרון מרכז",
-          "goals": null
-        }
-      },
-      {
         "id": "6b2dd2dd89156e447b20ae65",
         "date": "2027-01-01T22:00:00.000Z",
         "round": 5,
@@ -11164,6 +11116,22 @@
         "away": {
           "pid": 7035,
           "name": "הפועל כפס מערב צו פיוס",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b2dd2dd89156e447b20ae5f",
+        "date": "2027-01-02T07:00:00.000Z",
+        "round": 5,
+        "roundName": "שמינית גמר",
+        "home": {
+          "pid": 1055,
+          "name": "מכבי חיפה עודד",
+          "goals": null
+        },
+        "away": {
+          "pid": 2460,
+          "name": "הפ' כפס שמעון",
           "goals": null
         }
       },
@@ -11196,6 +11164,38 @@
         "away": {
           "pid": 4801,
           "name": "בני יהודה ת'א",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b2dd2dd89156e447b20ae61",
+        "date": "2027-01-03T16:30:00.000Z",
+        "round": 5,
+        "roundName": "שמינית גמר",
+        "home": {
+          "pid": 2912,
+          "name": "הפ' תא יאיר לרמן",
+          "goals": null
+        },
+        "away": {
+          "pid": 6016,
+          "name": "מכבי עמישב פת צו פיוס",
+          "goals": null
+        }
+      },
+      {
+        "id": "6b2dd2dd89156e447b20ae63",
+        "date": "2027-01-05T14:45:00.000Z",
+        "round": 5,
+        "roundName": "שמינית גמר",
+        "home": {
+          "pid": 5321,
+          "name": "מכבי פת חיים הנדלר",
+          "goals": null
+        },
+        "away": {
+          "pid": 2310,
+          "name": "הפ' ניר רמת השרון מרכז",
           "goals": null
         }
       },
