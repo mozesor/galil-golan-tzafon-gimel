@@ -16,7 +16,7 @@
     "name": "ליגת ילדים ג' חוף",
     "currentRound": 8
   },
-  "fetchedAt": "2027-01-01T15:56:02.658Z",
+  "fetchedAt": "2027-01-02T08:22:55.914Z",
   "teams": [
     {
       "id": "68d612211b7b720e58adef6b",
@@ -11085,70 +11085,6 @@
           "pid": 3059,
           "name": "הפועל ברנר צו פיוס",
           "goals": 0
-        }
-      },
-      {
-        "id": "6b2dd2dd89156e447b20ae5f",
-        "date": "2027-01-02T07:00:00.000Z",
-        "round": 5,
-        "roundName": "שמינית גמר",
-        "home": {
-          "pid": 1055,
-          "name": "מכבי חיפה עודד",
-          "goals": null
-        },
-        "away": {
-          "pid": 2460,
-          "name": "הפ' כפס שמעון",
-          "goals": null
-        }
-      },
-      {
-        "id": "6b2dd2dd89156e447b20ae60",
-        "date": "2027-01-02T09:00:00.000Z",
-        "round": 5,
-        "roundName": "שמינית גמר",
-        "home": {
-          "pid": 2336,
-          "name": "הפועל חיפה 1",
-          "goals": null
-        },
-        "away": {
-          "pid": 2811,
-          "name": "הפועל רג דרום",
-          "goals": null
-        }
-      },
-      {
-        "id": "6b2dd2dd89156e447b20ae64",
-        "date": "2027-01-02T09:00:00.000Z",
-        "round": 5,
-        "roundName": "שמינית גמר",
-        "home": {
-          "pid": 5331,
-          "name": "מ.ס.קדימה צורן",
-          "goals": null
-        },
-        "away": {
-          "pid": 4801,
-          "name": "בני יהודה ת'א",
-          "goals": null
-        }
-      },
-      {
-        "id": "6b2dd2dd89156e447b20ae62",
-        "date": "2027-01-02T16:00:00.000Z",
-        "round": 5,
-        "roundName": "שמינית גמר",
-        "home": {
-          "pid": 1263,
-          "name": "מכבי תל אביב עוז",
-          "goals": null
-        },
-        "away": {
-          "pid": 4213,
-          "name": "מ.כ. נוה יוסף חיים בוטון",
-          "goals": null
         }
       },
       {
